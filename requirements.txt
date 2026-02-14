@@ -1,0 +1,16 @@
+torch>=1.13
+torchvision
+numpy
+opencv-python
+gymnasium[atari]
+gymnasium[accept-rom-license]
+ale-py
+tensorboard
+fastapi
+uvicorn
+pydantic
+pyyaml
+matplotlib
+imageio
+imageio-ffmpeg
+pytest

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# Logs
+logs/
+*.log
+
+# TensorBoard
+logs/tensorboard/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Pytest
+.pytest_cache/
+
+# Environment variables
+.env
+
+# Docker
+*.tar
+
+# Large files (optional but recommended)
+models/*.pth
+gameplay_videos/*.mp4
